@@ -1,0 +1,6 @@
+# ZipCrack has no mandatory dependencies - the server runs on the Python
+# standard library alone (Python 3.8+).
+#
+# The only optional extra enables WinZip AES-128/192/256 archives.
+
+cryptography>=3.0 ; python_version >= "3.8"   # optional: AES support
