@@ -2,4 +2,4 @@
 # Start the ZipCrack dashboard.
 set -euo pipefail
 cd "$(dirname "$0")"
-exec python3 app.py "$@"
+exec python3 app.py "$@""
